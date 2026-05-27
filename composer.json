@@ -1,0 +1,52 @@
+{
+    "name": "phpnomad/chronos-integration",
+    "description": "Chronos-backed implementation of the phpnomad/chrono catalog. One concrete class fulfilling every non-platform chrono interface against cakephp/chronos.",
+    "type": "library",
+    "homepage": "https://github.com/phpnomad/chronos-integration",
+    "readme": "README.md",
+    "license": "MIT",
+    "keywords": [
+        "phpnomad",
+        "chronos",
+        "cakephp",
+        "time",
+        "clock",
+        "chrono",
+        "integration"
+    ],
+    "scripts": {
+        "php-cs-fixer": "php-cs-fixer fix",
+        "test": "phpunit"
+    },
+    "autoload": {
+        "psr-4": {
+            "PHPNomad\\Chronos\\Integration\\": "lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PHPNomad\\Chronos\\Integration\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alex Standiford",
+            "email": "alex@standiford.us"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "ext-intl": "*",
+        "phpnomad/chrono": "^1.0",
+        "phpnomad/loader": "^1.0 || ^2.0",
+        "cakephp/chronos": "^2.4 || ^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    }
+}
